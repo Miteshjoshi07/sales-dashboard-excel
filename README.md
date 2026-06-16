@@ -175,4 +175,4 @@ Top Sales Months:
 
 Aspiring Data Analyst
 
-GitHub: https://github.com/miteshjoshi07
+GitHub: https://github.com/Miteshjoshi07
